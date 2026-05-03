@@ -1,0 +1,98 @@
+:root {
+  /* Colors - Modern Playful Palette */
+  --color-primary: #FF6B6B; /* Vibrant Coral/Red */
+  --color-primary-light: #FF8E8E;
+  --color-secondary: #4ECDC4; /* Mint/Teal */
+  --color-tertiary: #FFE66D; /* Sunny Yellow */
+  --color-accent: #6C5CE7; /* Purple */
+  
+  --color-background: #F7F9FC; /* Soft Blue/Grey Background */
+  --color-surface: #FFFFFF; /* White Cards */
+  --color-text: #2D3436; /* Dark Grey for readability */
+  --color-text-muted: #636E72;
+  
+  /* Typography */
+  --font-heading: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+  
+  /* Borders & Shadows */
+  --radius-sm: 12px;
+  --radius-md: 24px;
+  --radius-lg: 36px;
+  --radius-pill: 9999px;
+  
+  --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
+  --shadow-md: 0 10px 20px rgba(0,0,0,0.08);
+  --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
+  --shadow-colored: 0 8px 24px rgba(255, 107, 107, 0.25);
+  
+  /* Transitions */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 0.5em;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+button {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all var(--transition-bounce);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 4px solid white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
